@@ -15,6 +15,6 @@
     "express": "^5.2.1",
     "multer": "^2.5.0",
     "serve-index": "latest",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   }
 }
